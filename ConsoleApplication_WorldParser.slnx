@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ConsoleApplication_WorldParser/ConsoleApplication_WorldParser.vcxproj" Id="1bfea7f3-86de-4bea-acaa-34a8f83dd7d4" />
+</Solution>
